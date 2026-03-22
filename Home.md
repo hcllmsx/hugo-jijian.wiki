@@ -23,10 +23,10 @@
 
 ## 特性一览
 
-- 可视化配置工具 — `极简（jijian）主题-config-tools.html`
+- 可视化配置工具 — `极简（jijian）主题-极简（jijian）配置工具-config-tools.html`
 - 完美的中文统计 — 精准字数与阅读时长
 - Pagefind 搜索 — 高性能静态搜索
-- 路径级密码保护 — Vercel Edge Middleware
+- 文章内容级安全加密 — 静态本地 AES 加密
 - 本土化社交图标 — 哔哩哔哩、豆瓣等
 - 图片优雅灯箱 — medium-zoom
 - 中文古文竖排 — 完美支持中文古诗词竖排版展现
